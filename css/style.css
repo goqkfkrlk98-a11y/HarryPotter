@@ -1,0 +1,64 @@
+/* layout */
+#header {
+  width: 100%;
+  height: 70px;
+  background-color: #434343;
+}
+/* container */
+.container {
+  width: 1160px;
+  margin: 0 auto;
+}
+/* header */
+.header_inner {
+  font-family: "GMarketSans";
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+ul {
+  display: flex;
+}
+ul.menu li a {
+  display: block;
+  padding: 10px 60px;
+  color: #c9c9c9;
+  font-size: 13px;
+  line-height: 1;
+}
+h1.logo {
+  position: absolute;
+  left: 50px;
+  margin-left: 300px;
+}
+h2.login_box {
+  position: absolute;
+  right: 50px;
+  margin-right: 300px;
+  line-height: 1;
+}
+h2.login_box a {
+  font-family: "GMarketSans";
+  font-size: 12px;
+  font-weight: 200;
+  color: #c9c9c9;
+  border: 1px solid #bdbbbb;
+  border-radius: 50px;
+  padding: 5px 10px;
+}
+.banner {
+  width: 100%;
+  height: 580px;
+  background: url(../img/banner\ img01.jpg);
+  position: relative;
+}
+.banner_title {
+  position: absolute;
+  top: 170px;
+  left: 360px;
+}
+.banner_title01 {
+  font-size: 30px;
+  color: #949292;
+}
